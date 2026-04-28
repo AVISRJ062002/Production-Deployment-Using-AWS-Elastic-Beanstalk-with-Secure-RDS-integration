@@ -1,0 +1,12 @@
+region              = "us-east-1"
+project_name        = "internship-beanstalk"
+environment         = "dev"
+beanstalk_app_name  = "internship-flask-app"
+beanstalk_env_name  = "internship-flask-env"
+db_engine           = "mysql"
+db_name             = "appdb"
+db_username         = "appadmin"
+app_min_size        = 2
+app_max_size        = 4
+db_multi_az         = false
+db_deletion_protection = true
